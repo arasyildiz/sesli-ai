@@ -1,0 +1,7 @@
+anthropic
+openai-whisper
+sounddevice
+scipy
+streamlit
+python-dotenv
+pyttsx3
